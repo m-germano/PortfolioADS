@@ -22,7 +22,7 @@
 ## 📌 Atalhos
 
 - [Identificação do projeto](#identificacao-do-projeto)
-- [🏢 Empresa parceira](#empresa-parceira)
+- [🏢 Parceiro do projeto](#parceiro-do-projeto)
 - [❗ Problema](#problema)
 - [✅ Solução](#solucao)
 - [📅 Cronograma e entregas](#cronograma-e-entregas)
@@ -56,18 +56,18 @@
 
 ---
 
-<a id="empresa-parceira"></a>
+<a id="parceiro-do-projeto"></a>
 
 <br>
 
-## 🏢 Empresa parceira
+## 🏢 Parceiro do projeto
 
 | Item | Descrição |
 |---|---|
-| Empresa parceira | [Pro4Tech](https://www.linkedin.com/company/pro4tech/) |
+| Parceiro | [Pro4Tech](https://www.linkedin.com/company/pro4tech/) |
 | Representantes | Larissa Souza e Rafael Monteiro |
 | Contexto do desafio | Atendimento ao cliente, triagem e gestão de demandas |
-| Professor P2 | Gerson Penha |
+| Professor | Gerson Penha |
 | Parceiro acadêmico | Fatec São José dos Campos - Prof. Jessen Vidal |
 
 ---
@@ -92,11 +92,11 @@ Além da experiência do solicitante, o projeto precisava atender às necessidad
 
 ## ✅ Solução
 
-Desenvolvemos o **SyncDesk**, uma plataforma que integra um aplicativo mobile para solicitantes, uma aplicação web para atendentes e administradores e uma API central para as regras de negócio e a persistência dos dados.
+Desenvolvemos o **SyncDesk**, uma plataforma que integra um aplicativo mobile para solicitantes, uma aplicação web para atendentes e administradores e uma interface de programação de aplicações (Application Programming Interface — API) central para as regras de negócio e a persistência dos dados.
 
 O cliente inicia o atendimento pelo aplicativo, responde à triagem automatizada e acompanha a conversa e o chamado. Na interface web, os atendentes dão continuidade ao suporte, organizam as solicitações e atualizam sua situação. Os administradores gerenciam usuários, acompanham a operação e consultam os indicadores do sistema.
 
-A comunicação combina **APIs REST** para consultas e operações de negócio com **WebSocket** para o chat em tempo real. O **PostgreSQL** armazena os dados relacionais, enquanto o **MongoDB** mantém as mensagens e as interações das conversas.
+A comunicação combina **APIs REST** (Representational State Transfer, transferência de estado representacional), que seguem um estilo arquitetural de organização de recursos, para consultas e operações de negócio com **WebSocket** para o chat em tempo real. O **PostgreSQL** armazena os dados relacionais, enquanto o **MongoDB** mantém as mensagens e as interações das conversas.
 
 ### Principais funcionalidades
 
@@ -119,7 +119,7 @@ A comunicação combina **APIs REST** para consultas e operações de negócio c
 | SyncDesk API | Autenticação, regras de negócio, chamados, triagem, conversas, arquivos e persistência |
 | SyncDesk Mobile | Acesso do solicitante ao atendimento, aos chamados, ao histórico e ao perfil |
 | SyncDesk Web | Operação dos atendentes e administração de usuários, chamados e indicadores |
-| SyncDesk Library | SDK compartilhado de integração, desenvolvido por outro integrante da equipe |
+| SyncDesk Library | Kit de desenvolvimento de software (Software Development Kit — SDK) compartilhado de integração, desenvolvido por outro integrante da equipe |
 
 As aplicações também possuem tratamento de sessão, estados de carregamento, retorno de erros e atualização das informações. Na interface web, o WebSocket atende à conversa aberta, enquanto a consulta periódica de dados mantém os avisos globais de novas mensagens e alterações nos chamados.
 
@@ -173,6 +173,10 @@ A demonstração apresenta a primeira etapa do SyncDesk, com o fluxo inicial de 
 
 ## 🛠️ Tecnologias utilizadas
 
+JWT (JSON Web Token) é um formato de token utilizado na autenticação; JSON (JavaScript Object Notation, notação de objetos JavaScript) é um formato de representação e troca de dados. JSX é uma extensão de sintaxe do JavaScript que permite descrever a interface em uma marcação semelhante à de HTML. S3 (Simple Storage Service, serviço de armazenamento simples) identifica a interface de armazenamento compatível utilizada pelo MinIO.
+
+HTML (HyperText Markup Language, linguagem de marcação de hipertexto) estrutura o conteúdo das páginas; CSS (Cascading Style Sheets, folhas de estilo em cascata) define sua apresentação visual. SQL (Structured Query Language, linguagem de consulta estruturada) é utilizada para consultar e manipular dados em bancos relacionais.
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python">
   &nbsp;
@@ -221,7 +225,7 @@ Na aplicação web, contribuí com telas e componentes em **React**, consumo de 
 
 No aplicativo mobile, atuei com **React Native, Expo e TypeScript**, participando da construção e integração das interfaces de acesso, acompanhamento de chamados e comunicação com o suporte. Essa atuação exigiu atenção à navegação, à manutenção da sessão e às diferenças entre o funcionamento no navegador, no emulador e no dispositivo móvel.
 
-Também participei dos ajustes de comunicação em tempo real e da validação dos fluxos entre as interfaces e a API. A integração do chat exigiu alinhar o histórico recuperado por requisições HTTP às novas mensagens recebidas pelo WebSocket, mantendo a experiência de atendimento coerente entre os participantes.
+Também participei dos ajustes de comunicação em tempo real e da validação dos fluxos entre as interfaces e a API. A integração do chat exigiu alinhar o histórico recuperado por requisições HTTP (Hypertext Transfer Protocol, protocolo de transferência de hipertexto) às novas mensagens recebidas pelo WebSocket, mantendo a experiência de atendimento coerente entre os participantes.
 
 Ao longo das sprints, colaborei na identificação de problemas, nos testes das funcionalidades e na organização das entregas. Os principais artefatos da minha atuação foram endpoints, regras de negócio, componentes de interface, integrações com a API, ajustes de persistência e correções nos fluxos de atendimento. A **SyncDesk Library foi desenvolvida por outro integrante da equipe**; minha contribuição se concentrou nos componentes da aplicação e em sua integração.
 

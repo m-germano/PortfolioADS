@@ -22,7 +22,7 @@
 ## 📌 Atalhos
 
 - [Identificação do projeto](#identificacao-do-projeto)
-- [🏢 Empresa parceira](#empresa-parceira)
+- [🏢 Parceiro do projeto](#parceiro-do-projeto)
 - [❗ Problema](#problema)
 - [✅ Solução](#solucao)
 - [📅 Cronograma e entregas](#cronograma-e-entregas)
@@ -47,24 +47,24 @@
 | Semestre do curso | 6º semestre |
 | Ano e semestre | 2026-2 |
 | Nome do projeto | Synapse |
-| Tipo de sistema | Plataforma web com inteligência artificial e processamento assíncrono |
+| Tipo de sistema | Plataforma web com inteligência artificial (IA) e processamento assíncrono |
 | Papel no Scrum | Desenvolvedor |
 | Atuação técnica | Fullstack: frontend, backend, dados e integração entre serviços |
-| Equipe | Titus Systems |
+| Equipe | Titus System |
 | Público-alvo | Profissionais de recursos humanos, gestores e auditores |
-| Situação do projeto | Em desenvolvimento, com entregas incrementais e apresentação final prevista para 03/12/2026 |
+| Situação do projeto | Concluído em 22/11/2026, com o encerramento da terceira sprint; apresentação na Feira de Soluções prevista para 03/12/2026 |
 
 ---
 
-<a id="empresa-parceira"></a>
+<a id="parceiro-do-projeto"></a>
 
 <br>
 
-## 🏢 Empresa parceira
+## 🏢 Parceiro do projeto
 
 | Item | Descrição |
 |---|---|
-| Empresa parceira | [Dom Rock](https://www.domrock.net/) |
+| Parceiro | [Dom Rock](https://www.domrock.net/) |
 | Pontos focais | Luiz Otavio e Andre Almeida |
 | Contexto do desafio | Estruturação de regras de negócio, simulação financeira e rastreabilidade das decisões |
 | Parceiro acadêmico | Fatec São José dos Campos - Prof. Jessen Vidal |
@@ -95,9 +95,11 @@ Desenvolvemos o **Synapse**, uma plataforma web que recebe propostas de regras d
 
 A solução utiliza inteligência artificial para interpretar a solicitação e gerar o código da regra. Esse código é executado em um ambiente isolado, sobre as bases utilizadas na simulação. Os cálculos financeiros são realizados de forma determinística pelo processamento da aplicação, enquanto o modelo de linguagem apoia a interpretação e a geração da lógica.
 
-O fluxo também contempla identificação de conflitos, correção da proposta, avaliação de viabilidade e sugestão de adaptações. As versões das regras, os artefatos do processamento e os resultados são preservados para permitir acompanhamento e consulta posterior.
+O escopo contempla identificação de conflitos, correção da proposta, avaliação de viabilidade e sugestão de adaptações. A preservação de versões, artefatos e resultados integra o acompanhamento do processamento. Os recursos de auditoria e transparência integram a terceira sprint, concluída em 22/11/2026.
 
-### Principais funcionalidades
+### Funcionalidades e escopo do projeto
+
+A relação a seguir reúne os recursos do projeto concluído. O cronograma registra o encerramento das três sprints e a apresentação na Feira de Soluções, ainda programada.
 
 - Autenticação e controle de acesso com Keycloak.
 - Entrada de regras de negócio por texto ou gravação de voz.
@@ -114,6 +116,8 @@ O fluxo também contempla identificação de conflitos, correção da proposta, 
 
 ### Arquitetura e integração
 
+API (Application Programming Interface, interface de programação de aplicações) designa o componente que disponibiliza as operações do sistema. REST (Representational State Transfer, transferência de estado representacional) é o estilo arquitetural utilizado para organizar o acesso a seus recursos.
+
 Organizamos o projeto em um monorepositório com quatro componentes principais:
 
 | Componente | Tecnologias principais | Responsabilidade |
@@ -123,9 +127,9 @@ Organizamos o projeto em um monorepositório com quatro componentes principais:
 | Codegen | Python, LangGraph e Gemini | Extração da regra, validação, geração de código e condução do fluxo de adaptação |
 | Worker | Python, RabbitMQ e Docker | Execução isolada do código, cálculo dos resultados e verificação de viabilidade |
 
-A API, o Codegen e o Worker trocam eventos por **RabbitMQ**. Os eventos transportam referências aos artefatos, e o **PostgreSQL** mantém os dados e o histórico necessários ao processamento. O frontend utiliza **REST** para operações e consultas e **Server-Sent Events (SSE)** para receber atualizações do andamento da simulação.
+A API, o Codegen e o Worker trocam eventos por **RabbitMQ**. Os eventos transportam referências aos artefatos, e o **PostgreSQL** mantém os dados e o histórico necessários ao processamento. O frontend utiliza **REST** para operações e consultas e **Server-Sent Events (SSE, eventos enviados pelo servidor)** para receber atualizações do andamento da simulação.
 
-Essa separação permite acompanhar tarefas que demandam mais tempo sem manter uma requisição HTTP aberta durante todo o cálculo. Também delimita as responsabilidades: a API controla o ciclo da simulação, o Codegen produz a lógica assistida por IA e o Worker executa e avalia o resultado.
+Essa separação permite acompanhar tarefas que demandam mais tempo sem bloquear a requisição de submissão durante todo o cálculo. O canal SSE mantém uma conexão HTTP (Hypertext Transfer Protocol, protocolo de transferência de hipertexto) aberta para transmitir as atualizações. Também delimita as responsabilidades: a API controla o ciclo da simulação, o Codegen produz a lógica assistida por IA e o Worker executa e avalia o resultado.
 
 ---
 
@@ -135,13 +139,15 @@ Essa separação permite acompanhar tarefas que demandam mais tempo sem manter u
 
 ## 📅 Cronograma e entregas
 
+Situação atualizada até **22/11/2026**, data de conclusão do projeto e da terceira sprint. A apresentação na Feira de Soluções permanece programada para **03/12/2026**.
+
 | Etapa | Data | Foco da entrega | Situação |
 |---|---|---|---|
 | Kick-off | 26/08/2026 | Entendimento do desafio e alinhamento com a Dom Rock | Concluído |
 | Sprint 1 | 27/09/2026 | Entrada por texto, simulação de viabilidade e histórico dos resultados | Concluída |
 | Sprint 2 | 25/10/2026 | Entrada por voz e assistência para adaptação das regras | Concluída |
-| Sprint 3 | 22/11/2026 | Auditoria, transparência e validação dos parâmetros | Em desenvolvimento |
-| Feira de Soluções | 03/12/2026 | Apresentação final do projeto | Programada |
+| Sprint 3 | 22/11/2026 | Auditoria, transparência e validação dos parâmetros | Concluída |
+| Feira de Soluções | 03/12/2026 | Apresentação pública do projeto concluído | Programada |
 
 ### Documentação das sprints
 
@@ -188,6 +194,10 @@ https://github.com/user-attachments/assets/5c50876b-64d8-44c6-9050-4d9dfb758745
 
 ## 🛠️ Tecnologias utilizadas
 
+JDBC (Java Database Connectivity, conectividade Java com bancos de dados) permite o acesso da aplicação Java ao banco. AMQP (Advanced Message Queuing Protocol, protocolo avançado de enfileiramento de mensagens) é utilizado na troca de mensagens entre serviços. JWT (JSON Web Token) é um formato de token utilizado na autenticação. JSON (JavaScript Object Notation, notação de objetos JavaScript) é um formato de representação e troca de dados; JSON Schema define regras para validar sua estrutura. OAuth 2.0 é um framework de autorização, e OpenID Connect acrescenta uma camada de autenticação.
+
+HTML (HyperText Markup Language, linguagem de marcação de hipertexto) estrutura o conteúdo das páginas; CSS (Cascading Style Sheets, folhas de estilo em cascata) define sua apresentação visual. SQL (Structured Query Language, linguagem de consulta estruturada) é utilizada para consultar e manipular dados em bancos relacionais.
+
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="48" height="48" alt="Vue.js" title="Vue.js">
   &nbsp;
@@ -232,17 +242,17 @@ https://github.com/user-attachments/assets/5c50876b-64d8-44c6-9050-4d9dfb758745
 
 ## 👨‍💻 Contribuições pessoais
 
-Atuo como **desenvolvedor fullstack**, participando da implementação e integração das funcionalidades do Synapse. Minha atuação conecta a experiência do usuário no frontend às regras de negócio, à persistência dos dados e ao processamento realizado pelos serviços do backend.
+Atuei como **desenvolvedor fullstack**, participando da implementação e integração das funcionalidades do Synapse. Minha atuação conectou a experiência do usuário no frontend às regras de negócio, à persistência dos dados e ao processamento realizado pelos serviços do backend.
 
-No frontend, trabalho com **Vue 3 e TypeScript** na construção e integração das telas de entrada de regras, acompanhamento da simulação e consulta aos resultados. Também contribuo com o tratamento de estados de carregamento, erros e atualizações do processamento, buscando apresentar ao usuário informações coerentes com a etapa em que sua solicitação se encontra.
+No frontend, trabalhei com **Vue 3 e TypeScript** na construção e integração das telas de entrada de regras, acompanhamento da simulação e consulta aos resultados. Também contribuí com o tratamento de estados de carregamento, erros e atualizações do processamento, buscando apresentar ao usuário informações coerentes com a etapa em que sua solicitação se encontra.
 
-No backend, participo do desenvolvimento e dos ajustes dos fluxos em **Java e Spring Boot**, incluindo endpoints, validações, consultas e integração com o **PostgreSQL**. Essa atuação envolve manter consistência entre os dados enviados pela interface, as regras armazenadas e as respostas disponibilizadas para acompanhamento e histórico.
+No backend, participei do desenvolvimento e dos ajustes dos fluxos em **Java e Spring Boot**, incluindo endpoints, validações, consultas e integração com o **PostgreSQL**. Essa atuação envolveu manter consistência entre os dados enviados pela interface, as regras armazenadas e as respostas disponibilizadas para acompanhamento e histórico.
 
-Na integração com os serviços em **Python**, contribuo para conectar a entrada da regra ao processamento assistido por inteligência artificial e à execução da simulação. O trabalho com **RabbitMQ** e os contratos compartilhados exige atenção aos formatos das mensagens, aos identificadores e às mudanças de estado, para que as etapas sejam acompanhadas corretamente pela aplicação.
+Na integração com os serviços em **Python**, contribuí para conectar a entrada da regra ao processamento assistido por inteligência artificial e à execução da simulação. O trabalho com **RabbitMQ** e os contratos compartilhados exigiu atenção aos formatos das mensagens, aos identificadores e às mudanças de estado, para que as etapas sejam acompanhadas corretamente pela aplicação.
 
-Também participo da integração dos recursos de voz e da apresentação dos parâmetros extraídos, considerando a necessidade de revisão e correção pelo usuário. Nos resultados, trabalho com a disponibilização das informações calculadas pelos serviços, preservando a distinção entre a interpretação realizada pela IA e os valores produzidos pela simulação.
+Também participei da integração dos recursos de voz e da apresentação dos parâmetros extraídos, considerando a necessidade de revisão e correção pelo usuário. Nos resultados, trabalhei com a disponibilização das informações calculadas pelos serviços, preservando a distinção entre a interpretação realizada pela IA e os valores produzidos pela simulação.
 
-Ao longo das sprints, colaboro na validação dos fluxos completos, na investigação de problemas de integração e nos ajustes necessários às entregas. Os principais artefatos da minha atuação incluem componentes de interface, endpoints, regras de validação, consultas, integração de eventos e correções no fluxo entre submissão, processamento, histórico e resultado.
+Ao longo das sprints, colaborei na validação dos fluxos completos, na investigação de problemas de integração e nos ajustes necessários às entregas. Os principais artefatos da minha atuação incluem componentes de interface, endpoints, regras de validação, consultas, integração de eventos e correções no fluxo entre submissão, processamento, histórico e resultado.
 
 ---
 

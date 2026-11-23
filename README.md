@@ -45,11 +45,11 @@
 
 ### Informações pessoais básicas
 
-Meu nome é **Matheus Germano**, tenho **23 anos** e sou de **São José dos Campos - SP**.
+Meu nome é **Matheus Germano**, tenho **23 anos** e sou de **São José dos Campos, no estado de São Paulo (SP)**.
 
 
 ### Curso
-Atualmente curso o **6º semestre do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas** na **Fatec São José dos Campos - Prof. Jessen Vidal**.
+Atualmente curso o **6º semestre do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)** na **Faculdade de Tecnologia (Fatec) de São José dos Campos - Prof. Jessen Vidal**.
 
 ### Histórico acadêmico
 
@@ -59,15 +59,15 @@ Na Fatec, minha formação vem sendo construída principalmente por meio dos pro
 
 ### Motivação para entrar na Fatec
 
-Escolhi a Fatec por ser uma instituição reconhecida pela formação prática, pela proximidade com o mercado de tecnologia e pela metodologia de ensino baseada em projetos reais. A proposta dos APIs foi um dos fatores mais importantes nessa escolha, pois permite aprender tecnologia de forma aplicada, trabalhando em equipe, com prazos, clientes, entregas incrementais e desafios próximos aos encontrados no ambiente profissional.
+Escolhi a Fatec por ser uma instituição reconhecida pela formação prática, pela proximidade com o mercado de tecnologia e pela metodologia de ensino baseada em projetos reais. A proposta dos projetos API foi um dos fatores mais importantes nessa escolha, pois permite aprender tecnologia de forma aplicada, trabalhando em equipe, com prazos, clientes, entregas incrementais e desafios próximos aos encontrados no ambiente profissional.
 
 Além disso, por morar em São José dos Campos, vi na Fatec uma oportunidade de estudar em uma instituição conectada ao ecossistema tecnológico e industrial da região. Essa característica tornou o curso ainda mais relevante para minha formação, pois me permitiu desenvolver competências técnicas e comportamentais em um ambiente que valoriza solução de problemas, colaboração e aprendizado contínuo.
 
 ### Histórico profissional
 
-Atualmente trabalho como **estagiário de desenvolvimento de software na Q4TI**, atuando no desenvolvimento de soluções com tecnologias do ecossistema Microsoft, como **C#**, **ASP.NET**, **SQL Server**, **SharePoint** e **Microsoft Identity Manager (MIM)**. Também tenho contato com desenvolvimento web utilizando **React**, **HTML**, **CSS** e integração com bancos de dados relacionais.
+Atualmente trabalho como **estagiário de desenvolvimento de software na Q4TI**, atuando no desenvolvimento de soluções com tecnologias do ecossistema Microsoft, como **C#**, **ASP.NET**, **SQL Server**, **SharePoint** e **Microsoft Identity Manager (MIM)**. SQL (Structured Query Language, linguagem de consulta estruturada) é utilizada para consultar e manipular dados em bancos relacionais. Também tenho contato com desenvolvimento web utilizando **React**, **HTML** (HyperText Markup Language, linguagem de marcação de hipertexto), **CSS** (Cascading Style Sheets, folhas de estilo em cascata) e integração com bancos de dados relacionais.
 
-Antes da minha trajetória atual na Fatec, durante meu período no curso de **Ciência e Tecnologia da Universidade Federal de São Paulo (UNIFESP)**, tive experiência prática em infraestrutura de TI no **INPE**. Nesse estágio, atuei com administração de ambientes **Linux** e **Windows**, **Active Directory**, servidores **DHCP**, **DNS**, **SAMBA**, além de monitoramento com **Zabbix** e **Grafana**. Essa vivência foi importante para ampliar minha visão sobre infraestrutura, redes, suporte, documentação e operação de ambientes tecnológicos.
+Antes da minha trajetória atual na Fatec, durante meu período no curso de **Ciência e Tecnologia da Universidade Federal de São Paulo (UNIFESP)**, tive experiência prática em infraestrutura de tecnologia da informação (TI) no **Instituto Nacional de Pesquisas Espaciais (INPE)**. Nesse estágio, atuei com administração de ambientes **Linux** e **Windows**, **Active Directory**, servidores **DHCP** (Dynamic Host Configuration Protocol, protocolo de configuração dinâmica de hosts), para configuração automática de rede, **DNS** (Domain Name System, sistema de nomes de domínio), para resolução de nomes, **SAMBA**, além de monitoramento com **Zabbix** e **Grafana**. Essa vivência foi importante para ampliar minha visão sobre infraestrutura, redes, suporte, documentação e operação de ambientes tecnológicos.
 
 Minha trajetória profissional e acadêmica me ajudou a construir um perfil analítico e prático, com capacidade de transitar entre backend, dados, suporte, infraestrutura e gestão técnica de projetos. Busco evoluir em ambientes que valorizem qualidade técnica, responsabilidade, aprendizado contínuo e impacto real por meio da tecnologia.
 
@@ -84,6 +84,10 @@ Minha trajetória profissional e acadêmica me ajudou a construir um perfil anal
   <summary><strong>Clique para visualizar os principais conhecimentos técnicos e metodológicos</strong></summary>
 
 <br>
+
+Nas integrações de software, API significa Application Programming Interface (interface de programação de aplicações), que permite a comunicação entre sistemas; esse uso difere da Aprendizagem por Projetos Integrados. REST (Representational State Transfer, transferência de estado representacional) é um estilo arquitetural utilizado em serviços web. SSE (Server-Sent Events, eventos enviados pelo servidor) permite receber atualizações contínuas do servidor.
+
+No tratamento de dados, ETL (Extract, Transform, Load) significa extração, transformação e carga. Em inteligência artificial (IA), RAG (Retrieval-Augmented Generation, geração aumentada por recuperação) combina a recuperação de informações com a geração de respostas. VS Code é o nome abreviado do editor Visual Studio Code.
 
 | Área | Conhecimentos desenvolvidos |
 |---|---|
@@ -109,9 +113,9 @@ Minha trajetória profissional e acadêmica me ajudou a construir um perfil anal
 
 Neste portfólio, apresento os seis projetos de **Aprendizagem por Projetos Integrados (API)** dos quais participei durante o Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas, como parte do **Trabalho de Graduação II**. Em cada relatório, descrevo o desafio, a solução, as tecnologias utilizadas, minhas contribuições e as competências desenvolvidas ao longo do semestre.
 
-No **SyncDesk**, do 5º semestre, atuei como desenvolvedor fullstack em uma plataforma de atendimento com aplicações mobile e web. O projeto foi concluído, incluindo a apresentação na Feira de Soluções. No **Synapse**, do 6º semestre, atuo como desenvolvedor fullstack em uma plataforma de regras de comissionamento por texto e voz, com simulação financeira e inteligência artificial. A apresentação final está programada para **03/12/2026**.
+No **SyncDesk**, do 5º semestre, atuei como desenvolvedor fullstack em uma plataforma de atendimento com aplicações mobile e web. O projeto foi concluído, incluindo a apresentação na Feira de Soluções. No **Synapse**, do 6º semestre, atuei como desenvolvedor fullstack em uma plataforma de regras de comissionamento por texto e voz, com simulação financeira e inteligência artificial. O projeto foi concluído em **22/11/2026**, com o encerramento da terceira sprint. A apresentação na Feira de Soluções está programada para **03/12/2026**.
 
-| Identificador | Empresa parceira | Breve descrição da solução | Papel Scrum | Arquivo |
+| Identificador | Parceiro | Breve descrição da solução | Papel Scrum | Arquivo |
 |---|---|---|---|---|
 | [1º Semestre - 2024-1](./API_1.md) | Fatec São José dos Campos - Prof. Jessen Vidal | Sistema web informativo sobre Metodologia Ágil, com conteúdos, avaliações, feedbacks e área administrativa | Scrum Master | [API_1.md](./API_1.md) |
 | [2º Semestre - 2024-2](./API_2.md) | Fatec São José dos Campos - Prof. Jessen Vidal | Aplicação desktop para cadastro, extração, consulta, edição e manutenção de informações de relatórios clínicos | Desenvolvedor | [API_2.md](./API_2.md) |
@@ -143,7 +147,7 @@ PortfolioADS/
         └── matheus-germano.jpg
 ```
 
-Organizei cada API em um arquivo separado para facilitar a leitura, a navegação e a avaliação. O `README.md` reúne minha apresentação e a visão geral dos projetos. Nos arquivos `API_1.md` a `API_6.md`, detalho a empresa parceira, o problema, a solução, os repositórios, as tecnologias, minhas contribuições, hard skills, soft skills e aprendizados. Nos relatórios do SyncDesk e do Synapse, também apresento o cronograma das entregas.
+Organizei cada API em um arquivo separado para facilitar a leitura, a navegação e a avaliação. O `README.md` reúne minha apresentação e a visão geral dos projetos. Nos arquivos `API_1.md` a `API_6.md`, detalho o parceiro, o problema, a solução, os repositórios, as tecnologias, minhas contribuições, hard skills, soft skills e aprendizados. Nos relatórios do SyncDesk e do Synapse, também apresento o cronograma das entregas.
 
 ---
 
@@ -153,17 +157,17 @@ Organizei cada API em um arquivo separado para facilitar a leitura, a navegaçã
 
 ## 📈 Evolução durante o curso
 
-Ao longo dos seis APIs, minha evolução ocorreu de forma progressiva. No primeiro semestre, além de desenvolver páginas para o projeto Horus, assumi o papel de Scrum Master, organizando o time e ajudando a transformar o conteúdo sobre metodologia ágil em uma aplicação web funcional.
+Ao longo dos seis projetos API, minha evolução ocorreu de forma progressiva. No primeiro semestre, além de desenvolver páginas para o projeto Horus, assumi o papel de Scrum Master, organizando o time e ajudando a transformar o conteúdo sobre metodologia ágil em uma aplicação web funcional.
 
 No segundo semestre, passei a atuar de forma mais técnica como integrante do time de desenvolvimento, contribuindo com estrutura, telas, lógica de negócio e funcionalidades em um sistema voltado à extração de informações de documentos. Esse projeto ampliou minha compreensão sobre aplicações com banco de dados, interface, regras de negócio e uso de modelos de linguagem e visão.
 
-No terceiro semestre, atuei como Product Owner, desenvolvedor backend e responsável pelo processo de ETL dos dados no projeto AdaTrade. Esse API exigiu maturidade técnica e organizacional, pois envolveu grandes volumes de dados oficiais, construção de API REST, integração com frontend e comunicação direta com o cliente para definição do escopo, priorização e validação das entregas.
+No terceiro semestre, atuei como Product Owner, desenvolvedor backend e responsável pelo processo de ETL dos dados no projeto AdaTrade. Esse projeto exigiu maturidade técnica e organizacional, pois envolveu grandes volumes de dados oficiais, construção de API REST, integração com frontend e comunicação direta com o cliente para definição do escopo, priorização e validação das entregas.
 
 No quarto semestre, aprofundei minha atuação em backend e inteligência artificial aplicada. No AdaTech, trabalhei na estrutura do sistema, na criação de regras de negócio e na implementação de recursos envolvendo **RAG**, **Ollama** e automação da geração de instruções de registro aduaneiro. A experiência exigiu atenção a dados sensíveis, precisão técnica, integração entre IA e sistema web, além de cuidado com conformidade e revisão humana.
 
 No quinto semestre, atuei como **desenvolvedor fullstack** no **SyncDesk**, em parceria com a Pro4Tech. Contribuí com backend, frontend web e aplicativo mobile, integrando autenticação, chamados, triagem e comunicação em tempo real. O projeto ampliou minha experiência com Python, FastAPI, React, React Native, PostgreSQL e MongoDB, além de reforçar o cuidado com a consistência dos dados e a experiência do usuário em diferentes plataformas. Concluímos as sprints e apresentamos a solução na Feira de Soluções.
 
-No sexto semestre, atuo como **desenvolvedor fullstack** no **Synapse**, em parceria com a Dom Rock. O projeto reúne Vue, TypeScript, Java, Spring Boot e serviços Python em uma arquitetura com processamento assíncrono. Participo da integração entre a definição de regras por texto ou voz, o processamento assistido por IA e a apresentação dos resultados das simulações. Essa experiência aprofunda minha compreensão sobre contratos de dados, mensageria, validação e rastreabilidade.
+No sexto semestre, atuei como **desenvolvedor fullstack** no **Synapse**, em parceria com a Dom Rock. O projeto reúne Vue, TypeScript, Java, Spring Boot e serviços Python em uma arquitetura com processamento assíncrono. Participei da integração entre a definição de regras por texto ou voz, o processamento assistido por IA e a apresentação dos resultados das simulações. Essa experiência aprofundou minha compreensão sobre contratos de dados, mensageria, validação e rastreabilidade.
 
 Minha trajetória nos seis projetos conecta organização de equipe, desenvolvimento de interfaces, backend, tratamento de dados e inteligência artificial aplicada. Ao longo do curso, ampliei minha autonomia para atuar em diferentes camadas de uma aplicação e passei a considerar com mais atenção a relação entre necessidade de negócio, decisão técnica, qualidade da entrega e experiência do usuário.
 

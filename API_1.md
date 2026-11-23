@@ -21,7 +21,7 @@
 ## 📌 Atalhos
 
 - [Identificação do projeto](#identificação-do-projeto)
-- [🏢 Empresa parceira](#empresa-parceira)
+- [🏢 Parceiro do projeto](#parceiro-do-projeto)
 - [❗ Problema](#problema)
 - [✅ Solução](#solução)
 - [🔗 Link do repositório Git](#link-do-repositório-git)
@@ -51,15 +51,15 @@
 
 ---
 
-<a id="empresa-parceira"></a>
+<a id="parceiro-do-projeto"></a>
 
 <br>
 
-## 🏢 Empresa parceira
+## 🏢 Parceiro do projeto
 
 | Item | Descrição |
 |---|---|
-| Empresa parceira | Fatec São José dos Campos - Prof. Jessen Vidal |
+| Parceiro | Fatec São José dos Campos - Prof. Jessen Vidal |
 | Professor responsável pelos requisitos | Prof. Antonio Egydio |
 | Contexto | Projeto acadêmico desenvolvido no 1º semestre do curso de Análise e Desenvolvimento de Sistemas |
 
@@ -71,7 +71,7 @@
 
 ## ❗ Problema
 
-Estudantes e pessoas interessadas em Metodologia Ágil muitas vezes encontram conteúdos sobre Scrum de forma dispersa, pouco organizada ou excessivamente teórica. Essa dificuldade prejudica a compreensão de conceitos importantes, como Product Backlog, Sprint, Daily, DoR, DoD, MVP, Kanban e Planning Poker, principalmente para usuários iniciantes.
+Estudantes e pessoas interessadas em Metodologia Ágil muitas vezes encontram conteúdos sobre Scrum de forma dispersa, pouco organizada ou excessivamente teórica. Essa dificuldade prejudica a compreensão de conceitos importantes, como Product Backlog, Sprint, Daily, DoR (Definition of Ready, critérios para um item estar pronto para desenvolvimento), DoD (Definition of Done, critérios para considerar uma entrega concluída), MVP (Minimum Viable Product, produto mínimo viável), Kanban e Planning Poker, principalmente para usuários iniciantes.
 
 Além disso, quando o aprendizado ocorre apenas por leitura, o usuário pode não ter uma forma simples de testar se realmente compreendeu o conteúdo. Também existe dificuldade em coletar feedbacks sobre a clareza do material apresentado, o que limita melhorias futuras no conteúdo e na experiência de aprendizagem.
 
@@ -122,6 +122,8 @@ https://github.com/user-attachments/assets/823327df-775e-4a2e-a40f-c46fa5ddd712
 <br>
 
 ## 🛠️ Tecnologias utilizadas
+
+HTML (HyperText Markup Language, linguagem de marcação de hipertexto) estrutura o conteúdo das páginas; CSS (Cascading Style Sheets, folhas de estilo em cascata) define sua apresentação visual.
 
 <br>
 
@@ -237,7 +239,7 @@ Na parte técnica, desenvolvi parte da estrutura das páginas do site e apoiei a
 
 ## 📚 Aprendizados
 
-O principal aprendizado deste API foi compreender a dinâmica de um projeto desenvolvido com metodologia ágil. Antes do projeto, eu já tinha base técnica em programação, mas o semestre me mostrou a diferença entre saber programar individualmente e entregar um produto em equipe, com papéis definidos, planejamento e validação por etapas.
+O principal aprendizado deste projeto foi compreender a dinâmica de um projeto desenvolvido com metodologia ágil. Antes do projeto, eu já tinha base técnica em programação, mas o semestre me mostrou a diferença entre saber programar individualmente e entregar um produto em equipe, com papéis definidos, planejamento e validação por etapas.
 
 Também aprendi a importância de construir interfaces simples e funcionais. Como o objetivo do projeto era ensinar Metodologia Ágil, a organização do conteúdo tinha impacto direto na experiência do usuário. Isso me mostrou que tecnologia não se resume a código, mas também envolve clareza, usabilidade e comunicação.
 

@@ -22,7 +22,7 @@
 ## 📌 Atalhos
 
 - [Identificação do projeto](#identificacao-do-projeto)
-- [🏢 Empresa parceira](#empresa-parceira)
+- [🏢 Parceiro do projeto](#parceiro-do-projeto)
 - [❗ Problema](#problema)
 - [✅ Solução](#solucao)
 - [🔗 Link do repositório Git](#link-do-repositorio-git)
@@ -52,16 +52,16 @@
 
 ---
 
-<a id="empresa-parceira"></a>
+<a id="parceiro-do-projeto"></a>
 
 <br>
 
-## 🏢 Empresa parceira
+## 🏢 Parceiro do projeto
 
 | Item | Descrição |
 |---|---|
-| Empresa parceira | Fatec São José dos Campos - Prof. Jessen Vidal |
-| Representante | Prof. Marcus Nascimento |
+| Parceiro | Fatec São José dos Campos - Prof. Jessen Vidal |
+| Representante | **Prof. Marcus Nascimento, coordenador do curso de Logística** |
 | Área de atuação | Tecnologia, dados e inteligência artificial aplicada a negócios |
 
 ---
@@ -74,7 +74,7 @@
 
 O comércio exterior brasileiro gera grande volume de dados públicos, mas a análise desses dados pode ser complexa para usuários que não têm domínio técnico em manipulação de bases, consultas e tratamento de informações. Mesmo com dados oficiais disponíveis, a leitura desses arquivos exige conhecimento técnico e tempo para limpeza, padronização e interpretação.
 
-A empresa parceira propôs o desafio de facilitar a análise de importações e exportações dos estados brasileiros. O problema central era permitir que usuários identificassem estados e municípios em ascensão, estagnação ou declínio no mercado internacional, sem depender de processos manuais de tratamento de dados ou consultas complexas em bases extensas.
+O professor Marcus Nascimento, coordenador do curso de Logística e representante do parceiro acadêmico neste projeto do 3º semestre, propôs o desafio de facilitar a análise de importações e exportações dos estados brasileiros. O problema central era permitir que usuários identificassem estados e municípios em ascensão, estagnação ou declínio no mercado internacional, sem depender de processos manuais de tratamento de dados ou consultas complexas em bases extensas.
 
 ---
 
@@ -84,7 +84,7 @@ A empresa parceira propôs o desafio de facilitar a análise de importações e 
 
 ## ✅ Solução
 
-A equipe desenvolveu o **AdaTrade**, uma **plataforma web** voltada à análise do desempenho dos estados brasileiros no comércio exterior. O sistema organizou dados de importação e exportação por estado, município, ano, tipo de operação, produto e outros recortes relevantes. Para isso, foi criado um processo de **ETL** para extrair, limpar, padronizar e otimizar grandes volumes de dados históricos, disponibilizando as informações por meio de uma **API REST** consumida pelo frontend.
+A equipe desenvolveu o **AdaTrade**, uma **plataforma web** voltada à análise do desempenho dos estados brasileiros no comércio exterior. O sistema organizou dados de importação e exportação por estado, município, ano, tipo de operação, produto e outros recortes relevantes. Para isso, foi criado um processo de extração, transformação e carga de dados (**ETL**, do inglês Extract, Transform, Load) para preparar e organizar grandes volumes de dados históricos, disponibilizando as informações por meio de uma interface de programação de aplicações (**API**, do inglês Application Programming Interface) consumida pelo frontend. Essa interface adota REST (Representational State Transfer, transferência de estado representacional), estilo arquitetural usado para organizar o acesso aos recursos de serviços web.
 
 ### Principais funcionalidades
 
@@ -93,7 +93,7 @@ A equipe desenvolveu o **AdaTrade**, uma **plataforma web** voltada à análise 
 - Visualização de indicadores por período.
 - Filtros por produto, operação, localidade e recortes temporais.
 - Comparação de resultados entre estados.
-- Consulta de dados por NCM.
+- Consulta de dados por Nomenclatura Comum do Mercosul (NCM), sistema de classificação de mercadorias por códigos de oito dígitos, utilizado para identificar e agrupar os produtos nas análises de comércio exterior.
 - API REST para disponibilização dos dados tratados.
 - Processo de ETL para limpeza, padronização e otimização dos dados.
 - Estruturas otimizadas para melhorar desempenho das consultas.
@@ -126,6 +126,8 @@ https://github.com/user-attachments/assets/8f2286ae-6f95-4c98-94e9-a24ad9a0588f
 <br>
 
 ## 🛠️ Tecnologias utilizadas
+
+HTML (HyperText Markup Language, linguagem de marcação de hipertexto) estrutura o conteúdo das páginas; CSS (Cascading Style Sheets, folhas de estilo em cascata) define sua apresentação visual. SQL (Structured Query Language, linguagem de consulta estruturada) é utilizada para consultar e manipular dados em bancos relacionais.
 
 <br>
 
@@ -170,7 +172,7 @@ https://github.com/user-attachments/assets/8f2286ae-6f95-4c98-94e9-a24ad9a0588f
 | Dados e ETL | Python e Pandas | Extração, limpeza, tratamento, padronização e otimização de grandes bases históricas de comércio exterior |
 | Backend | TypeScript e NestJS | Construção da API REST responsável por disponibilizar os dados tratados para o frontend |
 | Banco de dados | SQL e PostgreSQL | Organização, armazenamento, consulta e análise dos dados de importação e exportação |
-| Performance | Cache em memória e tabelas pré-calculadas | Redução do tempo de resposta em consultas recorrentes e consultas com grande volume de dados |
+| Performance | Cache em memória e tabelas pré-calculadas | Estratégias para reduzir o tempo de resposta em consultas recorrentes e consultas com grande volume de dados |
 | Frontend | React, Vite, HTML e CSS | Desenvolvimento da interface web, consumo da API e apresentação dos indicadores ao usuário |
 | Design e prototipação | Figma | Apoio à prototipação, alinhamento visual e organização da experiência da interface |
 | Gestão do projeto | Jira e Scrum | Acompanhamento das atividades, priorização do backlog, organização das sprints e validação das entregas |
@@ -243,7 +245,7 @@ Os principais artefatos gerados foram scripts de ETL, bases tratadas, estrutura 
 |---|---|
 | Comunicação com cliente | Nas conversas com o representante da empresa parceira, alinhei expectativas sobre os recortes de análise de comércio exterior e transformei essas necessidades em itens de backlog para o time |
 | Visão de negócio | Ao estruturar consultas por estado, município, NCM e período, conectei os dados públicos disponíveis a funcionalidades úteis para apoiar análise de desempenho no comércio exterior |
-| Organização | Durante o desenvolvimento do ETL e da API, organizei bases, endpoints, filtros e prioridades de sprint para manter o MVP viável dentro do prazo do semestre |
+| Organização | Durante o desenvolvimento do ETL e da API, organizei bases, endpoints, filtros e prioridades de sprint para manter o produto mínimo viável (Minimum Viable Product — MVP) dentro do prazo do semestre |
 | Pensamento analítico | Ao lidar com grandes volumes de dados oficiais, precisei identificar inconsistências, definir padrões de limpeza e preparar estruturas mais eficientes para consulta |
 | Resolução de problemas | Quando consultas com grande volume de informação apresentaram risco de lentidão, implementei tabelas pré-calculadas e cache em memória para melhorar o desempenho da plataforma |
 | Colaboração | Durante a integração frontend-backend, alinhei contratos de dados com a equipe de frontend para corrigir divergências entre os dados retornados pela API e os dados exibidos na interface |
@@ -264,7 +266,7 @@ Aprendi que trabalhar com dados públicos exige muito cuidado. Antes de criar da
 
 Como Product Owner, desenvolvi minha capacidade de ouvir o cliente, traduzir necessidades em requisitos e equilibrar expectativas com viabilidade técnica. Como desenvolvedor backend e responsável pelo ETL, aprofundei meu conhecimento técnico e minha autonomia em decisões de arquitetura, dados e integração.
 
-Esse API também foi importante fora da sala de aula, pois o projeto AdaTrade foi apresentado no **PyDay SJC**, reforçando sua relevância técnica e meu envolvimento com a comunidade de tecnologia.
+Esse projeto também foi importante fora da sala de aula, pois apresentei o projeto AdaTrade no **PyDay São José dos Campos**, reforçando sua relevância técnica e meu envolvimento com a comunidade de tecnologia.
 
 ---
 

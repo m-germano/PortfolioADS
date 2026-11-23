@@ -21,7 +21,7 @@
 ## 📌 Atalhos
 
 - [Identificação do projeto](#identificacao-do-projeto)
-- [🏢 Empresa parceira](#empresa-parceira)
+- [🏢 Parceiro do projeto](#parceiro-do-projeto)
 - [❗ Problema](#problema)
 - [✅ Solução](#solucao)
 - [🔗 Link do repositório Git](#link-do-repositorio-git)
@@ -51,15 +51,15 @@
 
 ---
 
-<a id="empresa-parceira"></a>
+<a id="parceiro-do-projeto"></a>
 
 <br>
 
-## 🏢 Empresa parceira
+## 🏢 Parceiro do projeto
 
 | Item | Descrição |
 |---|---|
-| Empresa parceira | Fatec São José dos Campos - Prof. Jessen Vidal |
+| Parceiro | Fatec São José dos Campos - Prof. Jessen Vidal |
 | Professor responsável pelos requisitos | Prof. Giuliano Bertoti |
 | Contexto | Projeto acadêmico desenvolvido no 2º semestre do curso de Análise e Desenvolvimento de Sistemas |
 
@@ -95,7 +95,7 @@ A equipe desenvolveu o **MindDoc Analyzer**, uma **aplicação desktop** voltada
 - Edição manual dos dados extraídos.
 - Filtros por informações relevantes, como paciente, patologia e outros dados-chave.
 - Controle de acesso e autenticação.
-- Funcionamento local para preservar privacidade e reduzir dependência de APIs externas.
+- Funcionamento local para preservar privacidade e reduzir dependência de interfaces de programação de aplicações externas (Application Programming Interfaces — APIs), utilizadas para comunicação com outros sistemas.
 
 ---
 
@@ -124,6 +124,8 @@ https://github.com/user-attachments/assets/5ef23336-f4fe-4a3f-99b2-5dea512436ad
 <br>
 
 ## 🛠️ Tecnologias utilizadas
+
+CSS (Cascading Style Sheets, folhas de estilo em cascata) define a apresentação visual das telas.
 
 <br>
 
@@ -179,7 +181,9 @@ https://github.com/user-attachments/assets/5ef23336-f4fe-4a3f-99b2-5dea512436ad
 
 Atuei como **desenvolvedor** no time, participando da estruturação da aplicação, criação de telas, implementação da lógica de negócio e construção de funcionalidades. Contribuí para o fluxo de cadastro, consulta, edição e visualização das informações dos relatórios, conectando interface, regras de negócio e persistência de dados.
 
-Minhas principais contribuições técnicas envolveram o uso de **Java**, **programação orientada a objetos**, **CSS**, **MySQL**, **Maven**, **Git** e **GitHub**. Também participei de ajustes relacionados ao uso de **Ollama** no contexto de extração automatizada de informações. Os principais artefatos gerados foram telas de cadastro e consulta, regras de manipulação dos relatórios, ajustes de interface, apoio ao CRUD dos registros e correções realizadas ao longo das sprints para melhorar a estabilidade do sistema.
+Também auxiliei na definição e na organização das tarefas, articulando as implementações com as necessidades da equipe.
+
+Minhas principais contribuições técnicas envolveram o uso de **Java**, **programação orientada a objetos**, **CSS**, **MySQL**, **Maven**, **Git** e **GitHub**. Também participei de ajustes relacionados ao uso de **Ollama** no contexto de extração automatizada de informações. Os principais artefatos gerados foram telas de cadastro e consulta, regras de manipulação dos relatórios, ajustes de interface, apoio às operações de criação, leitura, atualização e exclusão dos registros (Create, Read, Update, Delete — CRUD) e correções realizadas ao longo das sprints para melhorar a estabilidade do sistema.
 
 ---
 

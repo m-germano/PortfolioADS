@@ -22,7 +22,7 @@
 ## 📌 Atalhos
 
 - [Identificação do projeto](#identificacao-do-projeto)
-- [🏢 Empresa parceira](#empresa-parceira)
+- [🏢 Parceiro do projeto](#parceiro-do-projeto)
 - [❗ Problema](#problema)
 - [✅ Solução](#solucao)
 - [🔗 Link do repositório Git](#link-do-repositorio-git)
@@ -52,15 +52,15 @@
 
 ---
 
-<a id="empresa-parceira"></a>
+<a id="parceiro-do-projeto"></a>
 
 <br>
 
-## 🏢 Empresa parceira
+## 🏢 Parceiro do projeto
 
 | Item | Descrição |
 |---|---|
-| Empresa parceira | TecSys Brasil |
+| Parceiro | TecSys Brasil |
 | Representante | Creonice Honório |
 | Área de atuação | Soluções tecnológicas aplicadas a processos aduaneiros e comércio exterior |
 | Parceiro acadêmico | Fatec São José dos Campos - Prof. Jessen Vidal |
@@ -85,14 +85,14 @@ O desafio era apoiar a geração de descrições claras, precisas e compatíveis
 
 ## ✅ Solução
 
-A equipe desenvolveu o **AdaTech**, uma **plataforma web** que utiliza inteligência artificial para apoiar a criação da instrução de registro aduaneiro. O sistema permite upload de PDFs de pedidos de compra, extração de Part-Numbers, sugestão de NCM e descrição dos itens, revisão manual das informações extraídas, geração de arquivo Excel com dados finais e consulta ao histórico de documentos processados.
+A equipe desenvolveu o **AdaTech**, uma **plataforma web** que utiliza inteligência artificial (IA) para apoiar a criação da instrução de registro aduaneiro. O sistema permite upload de pedidos de compra em PDF (Portable Document Format, formato de documento portátil), extração de Part-Numbers, sugestão de códigos da Nomenclatura Comum do Mercosul (NCM) e descrição dos itens, revisão manual das informações extraídas, geração de arquivo Excel com dados finais e consulta ao histórico de documentos processados. A NCM classifica mercadorias por códigos de oito dígitos; no projeto, a sugestão desses códigos apoia a identificação fiscal dos itens e permanece sujeita à revisão humana.
 
 ### Principais funcionalidades
 
 - Upload de PDF de pedido de compra.
 - Extração de Part-Numbers presentes no documento.
 - Sugestão de NCM e descrição de cada item.
-- Uso de RAG para apoiar a geração de respostas com contexto mais relevante.
+- Uso de geração aumentada por recuperação (Retrieval-Augmented Generation — RAG), técnica que recupera informações para fornecer contexto à geração de respostas pelo modelo.
 - Integração com Ollama para execução local de modelo de linguagem.
 - Formulário para revisão e correção das informações extraídas.
 - Geração de arquivo Excel com os dados finais.
@@ -128,6 +128,8 @@ https://github.com/user-attachments/assets/b4f9e0cd-0a5e-4060-8946-ffe45f44a007
 <br>
 
 ## 🛠️ Tecnologias utilizadas
+
+A interface de programação de aplicações (Application Programming Interface — API) permite a comunicação entre os componentes do sistema. HTML (HyperText Markup Language, linguagem de marcação de hipertexto) estrutura o conteúdo das páginas; CSS (Cascading Style Sheets, folhas de estilo em cascata) define sua apresentação visual.
 
 <br>
 
@@ -265,7 +267,7 @@ Os principais artefatos gerados foram endpoints da API, regras de processamento,
 
 O quarto API me ensinou que projetos com inteligência artificial exigem mais do que apenas conectar um modelo ao sistema. É necessário pensar em fluxo, validação, revisão, armazenamento, confiabilidade e clareza das informações geradas.
 
-Também aprendi que, em processos sensíveis, a automação deve apoiar o trabalho humano, não substituir completamente a responsabilidade de revisão. No caso do AdaTech, a IA ajudava a reduzir esforço manual e retrabalho, mas o sistema precisava permitir correções e validações antes da geração final.
+Também aprendi que, em processos sensíveis, a automação deve apoiar o trabalho humano, não substituir completamente a responsabilidade de revisão. No caso do AdaTech, a IA foi empregada com o objetivo de reduzir esforço manual e retrabalho, mas o sistema precisava permitir correções e validações antes da geração final.
 
 Do ponto de vista técnico, aprofundei minha experiência em backend com Python e FastAPI, integração com banco de dados, criação de regras de negócio e comunicação entre diferentes partes da aplicação. A implementação de recursos envolvendo RAG e Ollama reforçou meu interesse por soluções que combinam backend, inteligência artificial e automação de processos reais.
 
