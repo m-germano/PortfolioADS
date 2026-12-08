@@ -274,15 +274,15 @@ Ao longo das sprints, colaborei na identificação de problemas, nos testes das 
 
 <br>
 
-| Soft skill | Exemplo pontual no projeto |
+| Soft skill | Situação específica e atuação pessoal |
 |---|---|
-| Comunicação | Alinhei com a equipe os dados enviados e recebidos pelas interfaces para manter os fluxos de atendimento consistentes |
-| Colaboração | Trabalhei em conjunto com outros desenvolvedores na integração entre backend, aplicação web e aplicativo mobile |
-| Organização | Dividi as atividades em entregas menores e acompanhei suas dependências durante as sprints |
-| Resolução de problemas | Investiguei falhas de integração considerando requisições, sessão, persistência e comportamento das telas |
-| Adaptabilidade | Alternei entre tecnologias de backend, web e mobile conforme as necessidades do projeto |
-| Atenção à experiência do usuário | Considerei mensagens de erro, carregamento e atualização do chat para tornar o atendimento mais claro |
-| Responsabilidade | Validei os fluxos em que atuei antes de integrá-los às entregas da equipe |
+| Comunicação | Na integração do chat, o histórico chegava por HTTP e as novas mensagens pelo WebSocket. Alinhei com a equipe como esses dois retornos seriam apresentados na conversa, para que o solicitante no aplicativo e o atendente na web acompanhassem o mesmo atendimento. |
+| Colaboração | O atendimento atravessava componentes desenvolvidos por diferentes integrantes: API, interface web e aplicativo mobile. Trabalhei com os colegas na integração da conversa e do chamado entre essas partes, conferindo o comportamento das interfaces junto aos retornos do backend. |
+| Organização | Ao trabalhar nos fluxos de autenticação e chamados, precisei lidar com dependências entre sessão, acesso à API e exibição das informações. Dividi essas integrações em etapas menores e acompanhei as dependências durante as sprints, para validar cada parte antes de conferir o fluxo completo. |
+| Resolução de problemas | Nos ajustes do chat, precisei conciliar as mensagens já armazenadas com aquelas recebidas durante a conversa. Investiguei a consulta do histórico, o recebimento pelo WebSocket e a atualização da tela em conjunto, em vez de analisar apenas a interface em que o problema aparecia. |
+| Adaptabilidade | O acompanhamento de chamados precisava funcionar tanto no navegador quanto no aplicativo. Ao contribuir com as duas interfaces, adaptei o trabalho com React para React Native e Expo, considerando as diferenças de navegação e manutenção da sessão no dispositivo móvel. |
+| Atenção à experiência do usuário | Nas telas de acesso e acompanhamento de chamados, o usuário precisava entender quando uma consulta estava carregando ou havia falhado. Trabalhei nos estados de carregamento, nas mensagens de erro e na atualização das informações, para tornar essas situações compreensíveis durante o atendimento. |
+| Responsabilidade | Antes de integrar minhas alterações nos fluxos de atendimento, participei da validação entre as interfaces e a API. Conferi sessão, permissões e atualização das informações nas funcionalidades em que atuei, pois uma tela isolada não demonstrava o funcionamento do atendimento entre solicitante e atendente. |
 
 </details>
 

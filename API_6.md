@@ -301,16 +301,16 @@ Ao longo das sprints, colaborei na validação dos fluxos completos, na investig
 
 <br>
 
-| Soft skill | Exemplo pontual no projeto |
+| Soft skill | Situação específica e atuação pessoal |
 |---|---|
-| Pensamento analítico | Relacionei os parâmetros informados pelo usuário às etapas necessárias para simular e apresentar o resultado |
-| Comunicação técnica | Alinhei estruturas de dados e comportamentos esperados com os integrantes responsáveis pelos diferentes componentes |
-| Colaboração | Participei dos ajustes de integração entre frontend, API e serviços de processamento |
-| Resolução de problemas | Investiguei falhas considerando o fluxo completo da solicitação, desde a interface até o retorno dos eventos |
-| Pensamento crítico | Considerei a necessidade de validar os parâmetros e conferir os resultados antes de apresentá-los como uma regra viável |
-| Adaptabilidade | Trabalhei com Vue, Java e Python conforme as necessidades das funcionalidades e integrações |
-| Organização | Acompanhei tarefas e dependências para integrar as entregas dentro do planejamento das sprints |
-| Responsabilidade | Dei atenção à consistência das informações e à rastreabilidade das operações em uma aplicação que trabalha com simulações financeiras |
+| Pensamento analítico | Ao integrar a entrada da regra e a consulta ao resultado, precisei distinguir a interpretação feita pela IA do cálculo executado na simulação. Relacionei os parâmetros apresentados na interface às etapas de processamento, mantendo essa separação ao disponibilizar os valores calculados e a comparação com o baseline. |
+| Comunicação técnica | O acompanhamento da simulação dependia de eventos trocados entre API, Codegen e Worker. Alinhei com os integrantes responsáveis por esses componentes os formatos das mensagens, os identificadores e as mudanças de estado, para relacionar as atualizações recebidas à solicitação exibida na interface. |
+| Colaboração | Na entrada de regras por voz, o trabalho envolvia captura e transcrição do áudio, extração dos parâmetros e apresentação para revisão. Participei da integração dessas etapas com a equipe, conectando o retorno dos serviços à interface em que o usuário podia conferir e corrigir as informações. |
+| Resolução de problemas | Na investigação de falhas entre a submissão da regra e o retorno da simulação, acompanhei o caminho da solicitação pela API e pelos eventos de processamento. Conferi identificadores, formatos das mensagens e estados retornados para localizar a etapa que precisava de ajuste e relacioná-la ao comportamento da tela. |
+| Pensamento crítico | Na apresentação dos parâmetros extraídos de texto ou voz, considerei que a interpretação da IA precisava de conferência. Contribuí com a revisão e a correção pelo usuário e preservei a distinção entre os parâmetros interpretados e os resultados calculados, sem tratar a sugestão do modelo como uma regra já validada. |
+| Adaptabilidade | A integração da simulação atravessava telas em Vue e TypeScript, endpoints em Java e serviços Python. Transitei entre essas partes ao conectar a submissão, o acompanhamento e o resultado, adaptando-me às tecnologias de cada componente para compreender como uma alteração afetava as demais etapas. |
+| Organização | A tela de acompanhamento dependia tanto dos retornos da API quanto das atualizações do processamento assíncrono. Acompanhei essas dependências durante as sprints e organizei minhas tarefas entre submissão, progresso, histórico e resultado, para integrar as partes ao fluxo completo da simulação. |
+| Responsabilidade | Ao disponibilizar o histórico e os resultados, precisei manter a relação entre a regra submetida e as informações devolvidas pelos serviços. Dei atenção aos identificadores e aos estados do processamento, pois o usuário precisava acompanhar qual solicitação havia produzido cada resultado e retomar sua consulta. |
 
 </details>
 
